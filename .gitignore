@@ -1,0 +1,13 @@
+
+__pycache__/
+*.pyc
+
+chinese_clip/
+checkpoints/
+outputs/
+datasets/
+configs/
+
+.DS_Store
+.idea/
+
